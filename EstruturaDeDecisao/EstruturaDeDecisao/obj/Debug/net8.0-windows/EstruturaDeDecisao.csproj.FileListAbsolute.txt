@@ -1,0 +1,36 @@
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.csproj.GenerateResource.cache
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.GeneratedMSBuildEditorConfig.editorconfig
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.AssemblyInfoInputs.cache
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.AssemblyInfo.cs
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.csproj.CoreCompileInputs.cache
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\bin\Debug\net8.0-windows\EstruturaDeDecisao.exe
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\bin\Debug\net8.0-windows\EstruturaDeDecisao.deps.json
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\bin\Debug\net8.0-windows\EstruturaDeDecisao.runtimeconfig.json
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\bin\Debug\net8.0-windows\EstruturaDeDecisao.dll
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\bin\Debug\net8.0-windows\EstruturaDeDecisao.pdb
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.dll
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\refint\EstruturaDeDecisao.dll
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.pdb
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.genruntimeconfig.cache
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\ref\EstruturaDeDecisao.dll
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.IMC.resources
+D:\VS\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.Natacao.resources
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.IMC.resources
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.Natacao.resources
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.triangulo.resources
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.csproj.GenerateResource.cache
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.GeneratedMSBuildEditorConfig.editorconfig
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.AssemblyInfoInputs.cache
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.AssemblyInfo.cs
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.csproj.CoreCompileInputs.cache
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.dll
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\refint\EstruturaDeDecisao.dll
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.pdb
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\bin\Debug\net8.0-windows\EstruturaDeDecisao.exe
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\bin\Debug\net8.0-windows\EstruturaDeDecisao.deps.json
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\bin\Debug\net8.0-windows\EstruturaDeDecisao.runtimeconfig.json
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\bin\Debug\net8.0-windows\EstruturaDeDecisao.dll
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\bin\Debug\net8.0-windows\EstruturaDeDecisao.pdb
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.genruntimeconfig.cache
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\ref\EstruturaDeDecisao.dll
+E:\Curso\2 Modulo\EstruturaDeDecisao\EstruturaDeDecisao\obj\Debug\net8.0-windows\EstruturaDeDecisao.raizes.resources
